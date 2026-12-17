@@ -1,0 +1,15 @@
+[Desktop Entry]
+Name=Power Switch
+Comment=Battery charging mode and graphics mode
+Type=Application
+Exec=cosmic-ext-applet-power-switch
+Terminal=false
+Categories=COSMIC;
+Keywords=COSMIC;Applet;Battery;Charging;Conservation;Graphics;GPU;
+Icon=battery-good-charging-symbolic
+StartupNotify=true
+NoDisplay=true
+X-CosmicApplet=true
+X-CosmicShrinkable=true
+X-HostWaylandDisplay=true
+X-CosmicHoverPopup=Auto
